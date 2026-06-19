@@ -211,3 +211,30 @@ Tests strategies against historical market data and reports performance.
 ## 📝 License
 
 MIT License - Use at your own risk.
+
+## 📱 Mobile Installation
+
+### Android (APK)
+1. Install Node.js, npm, Java JDK 17 and Android SDK.
+2. From the project root, run:
+   ```powershell
+   .\mobile\build-apk.ps1 -Setup
+   .\mobile\build-apk.ps1 -Sync -Build
+   ```
+3. The APK is generated at `android/app/build/outputs/apk/debug/app-debug.apk`.
+4. Transfer it to your phone and install it.
+
+### iOS (IPA / TestFlight)
+1. Install Xcode on macOS.
+2. Run:
+   ```bash
+   cd crypto_trading_bot/mobile
+   npm install @capacitor/core @capacitor/cli
+   npx cap add ios
+   npx cap sync
+   ```
+3. Open the iOS project in Xcode and archive or run on a connected device.
+
+### PWA
+The dashboard is also installable directly from the browser thanks to `manifest.json`.
+Open `http://<your-ip>:5000` on your phone and use the browser "Add to Home screen" option.
