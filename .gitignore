@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+.env
+*.log
+
+# Data files
+trades_history.json
+profit_intelligence.json
+alerts_history.json
+backtest_results/
+data/
+*.csv
+*.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build files
+dist/
+build/
+*.egg-info/
+
+# Config with secrets
+config.json
+credentials.env
+
+# Docker
+docker-compose.override.yml

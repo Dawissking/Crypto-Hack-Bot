@@ -1,0 +1,41 @@
+version: '3.8'
+
+services:
+  crypto-bot:
+    build: .
+    container_name: crypto-hack-bot
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    environment:
+      - EXCHANGE_API_KEY=${EXCHANGE_API_KEY}
+      - EXCHANGE_API_SECRET=${EXCHANGE_API_SECRET}
+      - EXCHANGE_NAME=binance
+    volumes:
+      - ./data:/app/data
+      - ./config.json:/app/config.json
+    networks:
+      - bot-network
+
+  # Optional: PostgreSQL for advanced analytics (future use)
+  db:
+    image: postgres:15-alpine
+    container_name: crypto-bot-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: cryptobot
+      POSTGRES_USER: ${DB_USER:-bot}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-changeme}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - bot-network
+    profiles:
+      - analytics
+
+volumes:
+  postgres_data:
+
+networks:
+  bot-network:
+    driver: bridge

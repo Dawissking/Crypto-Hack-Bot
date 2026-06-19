@@ -1,0 +1,30 @@
+# Crypto Hack Bot - Dependencies
+# Python 3.8+ required
+
+# No external dependencies required!
+# The bot uses only Python standard library modules:
+# - json (configuration and data serialization)
+# - time (scheduling and delays)
+# - logging (logging)
+# - hashlib, hmac (API authentication)
+# - urllib.request (HTTP requests to exchange APIs)
+# - statistics (technical indicators)
+# - math (calculations)
+# - argparse (CLI arguments)
+# - os, sys (system operations)
+# - ssl (secure connections)
+# - random (simulation mode)
+# - typing (type hints)
+# - datetime (timestamps)
+
+# For enhanced functionality, you may optionally install:
+# requests>=2.28.0  # Alternative HTTP library (faster than urllib)
+# pandas>=1.5.0     # For advanced data analysis with backtesting
+# numpy>=1.24.0     # For numerical computations
+# matplotlib>=3.6.0 # For charting and visualization
+
+# 📈 FOREX TRADING (MetaTrader 5)
+# Required to trade Forex / CFDs / Indices
+# Also requires MetaTrader 5 desktop client installed
+# Download from: https://www.metatrader5.com/en/download
+# MetaTrader5>=5.0.45
